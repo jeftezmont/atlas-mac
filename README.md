@@ -1,6 +1,6 @@
 # Atlas Mac
 
-> Esta es la versión anterior. Para nuevas consultas e instalación, usa [Calibre](https://github.com/jeftezmont/consultar-numeros-de-parte#calibre), que integra Mac, refacciones y cotizaciones.
+> Esta es la versión anterior. Para nuevas consultas e instalación, usa [Calibre](https://github.com/jeftezmont/calibre), que integra Mac, refacciones y cotizaciones.
 
 Identifica modelos de Mac por código Axxxx, identificador, EMC, número comercial o año. Verifica RAM, macOS original y máximo, pantalla y batería. Separa el soporte oficial de los parches de terceros.
 
